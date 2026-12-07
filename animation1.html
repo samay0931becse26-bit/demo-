@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        .child{
+            width:100px;
+            height:100px;
+            background-color:blue;
+            border:2px solid pink;
+            color:white;
+            animation-name: animation1,ani2;
+            animation-duration:8s;
+            position: relative;
+            animation-timing-function: linear;
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+        }
+
+        @keyframes animation1{
+            0%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            }
+            25%{
+                transform:translate(300px, 0px);
+                background-color:yellow;
+            }
+            50%{
+                transform:translate(300px, 300px);
+                background-color:brown;
+            }
+            75%{
+                transform:translate(0px, 300px);
+                background-color:red;
+            }
+            100%{
+                transform:translate(0px, 0px);
+                background-color:blue;
+            }
+        }
+        @keyframes ani2{
+            from{
+                transform:rotate(45deg);
+            }
+            to{
+                transform: rotate(85deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="child"> box 1</div>
+</body>
+</html>
